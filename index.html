@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Shadows of Destiny - Alpha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hud">
+    <div class="brand">SHADOWS OF DESTINY <small>ALPHA 0.1</small></div>
+    <div class="stats"><span>HP</span><div class="bar"><i id="hp"></i></div><span id="status">جاهز</span></div>
+    <div id="message">استكشف الساحة وجرّب أزرار الحركة والقتال</div>
+  </div>
+  <div id="controls">
+    <div class="move">
+      <button data-move="forward">▲</button>
+      <div><button data-move="left">◀</button><button data-move="back">▼</button><button data-move="right">▶</button></div>
+    </div>
+    <div class="actions">
+      <button id="dodge">تفادي</button>
+      <button id="attack" class="primary">هجوم</button>
+    </div>
+  </div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
